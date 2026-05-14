@@ -1,0 +1,28 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# VS Code / Cursor
+.vscode/
+.cursor/
+
+# Environment
+.env
+
+# Databases
+*.db
+vectordb/
+
+# Events
+events/*.jsonl
+
+# Videos
+videos/*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Ollama / model caches
+*.bin
